@@ -25,4 +25,12 @@ With so many areas of interest and crossover, it would have to be said despite w
 So what is the way forward that keeps the system easy to use and fluid? I believe the game to play is to remove the role of the technical rigging artist completely. That rigging and animation have almost zero technical overhead. If you speak to most people who want to do animation they don't say they want to be a rigger, they say they want to be an animator.
 
 
-### * What is the task really?
+### What is the task really?
+* Bring in the storyboard
+* Understanding hookups
+* Capture reference
+* Make it move
+* Pose to pose animation
+* Straight-ahead animation
+* Mix of bot Pose to pose and straight ahead animation
+
