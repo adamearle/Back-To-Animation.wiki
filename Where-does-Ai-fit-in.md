@@ -2,6 +2,7 @@
 * Kid, "Mom, Dad do you really use to build these characters point by point"
 * Parent, "Yeah kid we did, and before we people did it by typing in coordinates"
 
+***
 ## The bigger questions to ask for the future
 
 ### With the progress of Ai what tools do we really want?
