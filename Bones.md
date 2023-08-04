@@ -18,4 +18,9 @@ Bones are connected with meshes through deformations parenting and Constraints
 *
 *
 
-*
+## What does a rig need to do?
+A rig's purpose is to assist the animator to create the impression of movement
+* Assist
+* Impression
+* Movement
+
