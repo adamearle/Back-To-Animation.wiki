@@ -11,3 +11,4 @@ Searching for solutions.
 * Lock it down. Is snaping a solution?
 * Limited keyframing - Hidden baked keys.
 * Compatability - How to send animation data to other software? Do we really need to? What about Games? .abc is that a solution.
+* NO IK & NO FK - What we really want is straights and curves. Motion? Snaping? 3D Cursor? Locking/ Pinning
