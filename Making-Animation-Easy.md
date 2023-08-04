@@ -1,5 +1,5 @@
 How to make anything move or change over time and space?
-Searching for solutions
+Searching for solutions.
 
 * Stop using cursor sculpt grab tools.
 * How to get rid of rigging Ui picker.
@@ -7,5 +7,7 @@ Searching for solutions
 * Onion Skinning.
 * Motion Paths.
 * Selection is decision making and when it comes to animation we want to filter this down and keep it simple.
-* Rotating from different positions Lock it down and use the 3D cure.
-* Limited keyframing - hidden baked keys.
+* Rotating from different positions.
+* Lock it down. Is snaping a solution?
+* Limited keyframing - Hidden baked keys.
+* Compatability - How to send animation data to other software? Do we really need to? What about Games? .abc is that a solution.
