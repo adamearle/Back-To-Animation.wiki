@@ -1,4 +1,4 @@
-## # What is a bone?
+## What is a bone?
 At the moment a bone seems to be a point in space that can connect to other points in space.
 Bones are connected with meshes through deformations parenting and Constraints
 * Bones
