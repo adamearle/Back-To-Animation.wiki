@@ -1,12 +1,16 @@
 How to make anything move or change over time and space?
 Searching for solutions.
 
+* Capture reference
+* Easily bring in references and animatics
+* Working with only one timeline
+* Visualise waveforms
 * Stop using cursor sculpt grab tools.
-* How to get rid of rigging Ui picker.
-* Keeping the animator in the viewport.
+* Getting rid of rigging Ui pickers.
+* Keep animators in the viewport and the timeline.
 * Onion Skinning.
-* Motion Paths.
-* Selection is decision making and when it comes to animation we want to filter this down and keep it simple.
+* Updated Motion Paths.
+* Selection is decision making and when it comes to animation we want to filter this down and keep it simple. how to simplify _(This is a big topic)_ ?
 * Rotating from different positions.
 * Lock it down. Is snaping a solution?
 * Limited keyframing - Hidden baked keys.
