@@ -11,5 +11,18 @@ How to do this picking and choosing from the above overall is going to affect th
 Cost, Time, and Resources, we need to take into consideration that not everyone, and largely most of the world does not have an endless supply of these.
 Usually, a project is heavily affected by one of the three costs, Time or Resources.
 
-## What's Senario
-So what are the scenarios that artists, animators, directors, producers, managers and the rest are faced with here?
+## What's the Scenario for Animation and have we lost our way?
+In other words what your flavor artists, animators, directors, producers, managers and the rest are faced with here?
+
+1. 3D 
+1. 2D Traditional
+1. 2D Cutout
+1. Stop Motion
+1. Hybrid
+1. Ai Filtering
+
+ 
+
+
+
+
