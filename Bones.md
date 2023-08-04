@@ -12,6 +12,10 @@ Bones are connected with meshes through deformations parenting and Constraints
 *
 *
 
+## What does a bone need to do? 
+* Be keyframe
+* Move in space
+* Manipulate designated objects
 
 ## Reinventing weight painting, do we need it?
 *
@@ -24,7 +28,7 @@ A rig's purpose is to assist the animator to create the impression of movement
 * Impression
 * Movement
 
-What are bones limitations
+## What are bones limitations
 * It's a single point in space
 * It can only be connected with other bones directly
 >1. Other connection methods
