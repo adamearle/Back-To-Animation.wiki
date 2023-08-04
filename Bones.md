@@ -24,3 +24,10 @@ A rig's purpose is to assist the animator to create the impression of movement
 * Impression
 * Movement
 
+What are bones limitations
+* It's a single point in space
+* It can only be connected with other bones directly
+>1. Other connection methods
+>1. Use deformers for connecting with geometry.
+>1. Constraints
+*
