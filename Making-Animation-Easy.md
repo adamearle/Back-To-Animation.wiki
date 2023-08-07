@@ -1,10 +1,10 @@
 How to make anything move or change over time and space?
 Searching for solutions.
 
-* Capture reference
-* Easily bring in references and animatics
-* Working with only one timeline
-* Visualise waveforms
+* Capture reference.
+* Easily bring in references and animatics.
+* Working with only one timeline.
+* Visualise waveforms.
 * Stop using cursor sculpt grab tools.
 * Getting rid of rigging Ui pickers.
 * Keep animators in the viewport and the timeline.
@@ -15,16 +15,15 @@ Searching for solutions.
 * Lock it down. Is snaping a solution?
 * Limited keyframing - Hidden baked keys.
 * Compatability - How to send animation data to other software? Do we really need to? What about Games? .abc is that a solution.
-* NO IK & NO FK - What we really want is straights and curves. Motion? Snaping? 3D Cursor? Locking/ Pinning
+* NO IK & NO FK - What we really want is straights and curves. Motion? Snaping? 3D Cursor? Locking/ Pinning.
 
-## Facemaps potential way of animating
+## Facemaps potential way of animating.
 Facemaps to simplify the process of mesh and rig switching frame by frame are a potentially practical approach.
-
-Edge Boundaries of the face maps snaping to volume.
-FaceMaps As Selection handles.
-Facemap Switching Duplicating topology and switching geometry out.
-Facemap Rigging collection switching.
-Factmaps can behave as sticky points objects to be attached to and move along with those points
+> Edge Boundaries of the face maps snaping to volume.
+> FaceMaps As Selection handles.
+> Facemap Switching Duplicating topology and switching geometry out.
+> Facemap Rigging collection switching.
+> Factmaps can behave as sticky points objects to be attached to and move along with those points
 
 
 1. Standardize Mesh Regions:
