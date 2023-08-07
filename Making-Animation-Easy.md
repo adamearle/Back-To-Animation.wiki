@@ -83,3 +83,26 @@ Curve Controls could be added where animators can simply draw or modify curves d
 
 The combination of Curve Modifiers, bones, and facemaps could provide a more organic and intuitive way of manipulating and deforming characters. By having these systems interact with each other, you create a system that's both powerful and user-friendly, giving artists the control they need in a straightforward manner. This way, they can focus more on the creative aspect of animation rather than dealing with the complex technicalities of rigging.
 
+
+
+
+## Blender's Weight painting
+The idea of integrating weight painting, curves, and face maps together offers a new level of control over deformation and mesh manipulation. Let's explore how this could work:
+
+1. Localized Weight Painting with Face Maps:
+Facemaps can serve as a guide to confine the area for weight painting. For instance, if you have a face map of a character's arm, you could restrict weight painting to this specific region, ensuring you don't unintentionally influence other parts of the mesh. This is extremely helpful in managing complex characters with many overlapping parts.
+
+2. Curve-Controlled Weight Distribution:
+You could use a curve to control the weight distribution across a particular facemap. By adjusting the curve, you're effectively controlling how weights are distributed across that specific region of the mesh. This can allow for very fine control over deformations and how they taper off across a region.
+
+3. Dynamic Weight Adjustment with Curves:
+Curves could also be used to dynamically adjust weights. Example: a character's arm is bending, a curve could be used to adjust the weights of the vertices along the bend to create a more natural deformation.
+
+4. Interactive Weight Painting UI:
+In a potential tool UI, you could have an interactive representation of the face map where you could draw a curve directly on it to control the weight distribution. This can provide a more intuitive and visual approach to weight painting.
+
+5. Curve-Driven Morphing:
+For more advanced applications, Keyframe the vertices, curves driving blend shape or morphing effect, with weights controlling the strength of the Shape key for different parts of the facemap. Useful for creating localized effects like a bulging muscle during a strong movement.
+
+
+The fusion of weight painting, curves, and facemaps provides a robust and flexible system to control mesh deformations. It would let artists manipulate weights in a more visual and intuitive way, reducing the complexity of weight painting and making the process more artist-friendly. The aim would be to have a toolset that enhances the artistic control over character animations in Blender.
