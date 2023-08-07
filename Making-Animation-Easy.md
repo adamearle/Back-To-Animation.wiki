@@ -51,5 +51,4 @@ If an animator swap to a mesh with slightly different proportions, the face maps
 1. Seamless Transition:
 With face maps defining regions, transitions between different meshes can be smoother. For example, if a character is morphing from one form to another, face maps can ensure that the eyes, mouth, and other features transition seamlessly.
 
-Conclusion:
 Face maps can be a powerful tool in simplifying the process of mesh and rig swapping by creating a more intuitive, visual, and standardized way to work with different mesh regions. They can act as a bridge between the artistic intent of the animator and the technical requirements of the rigging system. Combining face maps with a user-friendly tool or add-on could make the process even more streamlined for animators.
