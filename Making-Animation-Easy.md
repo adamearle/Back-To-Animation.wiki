@@ -27,16 +27,16 @@ Facemaps to simplify the process of mesh and rig switching frame by frame are a 
 
 
 1. Standardize Mesh Regions:
-Face maps, you can create standardized regions of the mesh-like "left_eye", "mouth", "nose", etc. When swapping out a mesh, the tool can then use these face maps to align the new mesh correctly, ensuring features match up.
+Facemaps, you can create standardized regions of the mesh-like "left_eye", "mouth", "nose", etc. When swapping out a mesh, the tool can then use these face maps to align the new mesh correctly, ensuring features match up.
 
 1. Automate Weight Transfer:
-Face maps can assist in targeted weight transfer. For instance, if a face map defines the "left_arm" area, weights can be transferred specifically to that area from an old mesh to a new one, ensuring more accurate deformation.
+Facemaps can assist in targeted weight transfer. For instance, if a face map defines the "left_arm" area, weights can be transferred specifically to that area from an old mesh to a new one, ensuring more accurate deformation.
 
 1. Facial Animation & Expression Swaps:
 For characters, face maps can be incredibly useful for facial animation. An animator could quickly swap out different facial expressions by selecting predefined face maps and applying them to the character, creating an instant change in expression.
 
 1. Rig Attachment Points:
-Face maps can also define points where additional rigs or rig parts should attach. For example, if a character has a face map for "wings", a wing rig could automatically be attached at that position when the animator chooses to add wings.
+Face maps can also define points where additional rigs or rig parts should attach. For example, if a character has a facemap for "wings", a wing rig could automatically be attached at that position when the animator chooses to add wings.
 
 1. Interactive Interface:
 Imagine an interface where the animator simply clicks on a visual representation of the character's face map (e.g., a clickable face layout) and chooses from options like "swap to angry expression" or "attach horn rig".
@@ -48,6 +48,38 @@ Face maps can act as a guide when weight painting. If an animator or rigger want
 If an animator swap to a mesh with slightly different proportions, the face maps can help in auto-adjusting the rig to fit the new mesh correctly, especially for facial rigs.
 
 1. Seamless Transition:
-With face maps defining regions, transitions between different meshes can be smoother. For example, if a character is morphing from one form to another, face maps can ensure that the eyes, mouth, and other features transition seamlessly.
+With face maps defining regions, transitions between different meshes can be smoother. For example, if a character is morphing from one form to another, facemaps can ensure that the eyes, mouth, and other features transition seamlessly.
 
-Face maps can be a powerful tool in simplifying the process of mesh and rig swapping by creating a more intuitive, visual, and standardized way to work with different mesh regions. They can act as a bridge between the artistic intent of the animator and the technical requirements of the rigging system. Combining face maps with a user-friendly tool or add-on could make the process even more streamlined for animators.
+Facemaps can be a powerful tool in simplifying the process of mesh and rig swapping by creating a more intuitive, visual, and standardized way to work with different mesh regions. They can act as a bridge between the artistic intent of the animator and the technical requirements of the rigging system. Combining facemaps with a user-friendly tool or add-on could make the process even more streamlined for animators.
+
+
+
+
+## Blender's Curve Modifier 
+Curve Modifier is a powerful tool that deforms a mesh along a curve. This modifier is often used in animation to create non-linear and more organic transformations. Combining this with bones and face maps can indeed unlock interesting opportunities.
+
+How Facemaps and curves could work together:
+
+1. Curve-Based Bone Manipulation:
+The most straightforward application is to use curves to drive the deformation of bones, which in turn deform the mesh. This is especially useful for creating complex, smooth movements. For example, instead of having a series of bones for a spine with individual rotation controls, you could create a curve that represents the path of the spine. The bones follow this curve, allowing for more organic and easily controllable spine movements.
+
+1. Localized Deformation with Face Maps:
+You could also use facemaps in combination with curve modifiers for localized deformations. For instance, imagine you have a face map for a character's belly region. You could apply a curve modifier that only affects this face map, allowing for easy and direct control of belly deformation, which is great for breathing animations or portraying weight.
+
+1. Flexible Facial Rigging:
+For facial animation, you could use face maps to define regions of the face, and curves to drive the movement of those regions. For example, a curve could be used to animate a smile or frown, with the face map ensuring that only the mouth region of the mesh is affected.
+
+1. Advanced Expression Control:
+The Curve modifier can also be used to create more advanced facial expressions by allowing bones in the facial rig to follow custom paths. This can create more nuanced and unique expressions. The face maps can help to isolate the influence of these deformations to specific parts of the face.
+
+1. Procedural Animation and Rigging:
+Curves can also be used procedurally to generate animation or rigging effects. For example, you could create a setup where a wave-like motion is sent down a curve, which drives the movement of bones aligned to that curve, resulting in an automatic, wavy motion of a character's appendage.
+
+1. Simplified UI with Curve Controls:
+Curve Controls could be added where animators can simply draw or modify curves directly to animate the facial features or other regions defined by facmaps.
+
+1. Pen Tool or Curve sculpt tool driving the animation keyframing the points of the curve
+
+
+The combination of Curve Modifiers, bones, and facemaps could provide a more organic and intuitive way of manipulating and deforming characters. By having these systems interact with each other, you create a system that's both powerful and user-friendly, giving artists the control they need in a straightforward manner. This way, they can focus more on the creative aspect of animation rather than dealing with the complex technicalities of rigging.
+
