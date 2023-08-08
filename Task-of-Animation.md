@@ -1,7 +1,7 @@
-The story is established and now it is time to bring those ideas to the screen/ visuals.
+The story is established and now it's time to bring those ideas to the screen/ visuals.
 
 ## So what does this look like?
-Choose a genre - this will define how the story may be told. storytellers and communicator are going to lean on tropes and here and doing mash ups of these tropes.
+Choose a genre - this will define how the story may be told. storytellers and communicators are going to lean on tropes and here and doing mash-ups of these tropes.
 
 ## How to create animation 
 _(This is really what we want to know)_
