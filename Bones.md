@@ -50,6 +50,7 @@ A rig's purpose is to assist the animator to create the impression of movement
 
 
 ## What does a bone need to do?
+Would be good if all of this was at a frame-by-frame level.
 * Attachable
 * Flexible
 > * Straight
