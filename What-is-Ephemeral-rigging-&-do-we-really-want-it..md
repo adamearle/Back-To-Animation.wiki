@@ -13,7 +13,9 @@ Beautiful Animation https://vimeo.com/570818616
 The below example is a basic broken rig setup in Blender that used no constraints. The big idea here is taken from **Select & Rotate**.
 This very rough example shows the final result of animation with Blender using its current toolset. Blender has several tools that are being taken advantage of with this kind of setup for animation.
 1. Auto IK
-https://github.com/adamearle/Back-To-Animation/assets/16330340/e57df36c-51a8-47fb-a7c0-82d2d591c6ca
+
+https://github.com/adamearle/Back-To-Animation/assets/16330340/fa9b8058-2160-4e06-b013-23dcf5d0eef7
+
 1. 3D cursor
 1. Rotation mode.
 
