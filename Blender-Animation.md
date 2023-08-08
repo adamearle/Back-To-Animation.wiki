@@ -32,5 +32,5 @@ So what is the way forward that keeps the system easy to use and fluid? I believ
 * Make it move
 * Pose to pose animation
 * Straight-ahead animation
-* Mix of bot Pose to pose and straight ahead animation
+* A mix of both **Pose to Pose** and **Straight-Ahead** animation
 
