@@ -17,7 +17,8 @@ https://github.com/adamearle/Back-To-Animation/assets/16330340/e57df36c-51a8-47f
 1. 3D cursor
 1. Rotation mode.
 
-![ShareX_O6upfS65lG](https://github.com/adamearle/Back-To-Animation/assets/16330340/d6f1217c-8a87-42f3-a658-49dd740bf08a)
+![ShareX_O6upfS65lG](https://github.com/adamearle/Back-To-Animation/assets/16330340/fffd6a34-9750-427a-bdf2-c73b9e491520)
+
 1. Using bone's location as snap points.
 
 ![blender_MLNpmgu1TE](https://github.com/adamearle/Back-To-Animation/assets/16330340/b46b6464-3901-4144-8a1e-0e3c2564f2a8)
