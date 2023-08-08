@@ -27,7 +27,7 @@ Think of this as the way the wind blows your stick figure. Directional force is 
 This is the big picture! Animation isn't just about making things move; it's about telling a story or sharing an idea. Your animated stick figure could be used to show how to dance, tell a funny story, or explain how a plant grows. You're using pictures that move (frames) and the way they move (keys, time, space, force) to share something cool or important with the people watching.
 
 ## Acting and Dialogue
-1. Dialogue For Animation
+1. Dialogue For Animation.
 1. Always be economical.
 1. Hit the mouth shape 2 frames before you hear it.
 1. End of sentence = blink and maybe new pose.
@@ -39,11 +39,10 @@ This is the big picture! Animation isn't just about making things move; it's abo
 1. Reading the Peaks &  Valleys of the waveform. Vowels are valleys and Constance area peaks.
 
 ### Acting and Dialogue for Animation
-Always Be Economical
-In animation, you want to use the least amount of effort to convey the most information. Imagine trying to tell a story in only six pictures instead of sixty; you'd only draw the most important parts. This makes your animation clearer and saves time.
+**Always Be Economical** In animation, you want to use the least amount of effort to convey the most information. Imagine trying to tell a story in only six pictures instead of sixty; you'd only draw the most important parts. This makes your animation clearer and saves time.
 
 ### Hit the Mouth Shape 2 Frames Before You Hear It
-When characters talk, their mouths need to match the words. If a character says "Hi," their mouth needs to open like they're saying it. But the tricky part is you want the mouth to shape the word a tiny bit before the sound is heard. It's like starting to open a gift box just before someone says "surprise!"
+When characters talk, their mouths need to match the words. If a character says "Hi," their mouth needs to open like they're saying it. But the tricky part is you want the mouth to shape the word a tiny bit before the sound is heard. It's like starting to open a gift box just before someone says "Surprise!"
 
 ### End of Sentence = Blink and Maybe New Pose
 When people finish talking, they often blink or move a bit. In animation, doing this helps the character look more real. Think of it like taking a breath after finishing a sentence in a storybook.
@@ -66,7 +65,7 @@ Characters should move a little, even if they're standing still. It's like how y
 ### Reading the Peaks & Valleys of the Waveform
 When looking at the sound of the dialogue, vowels (like 'a' or 'o') look like valleys and consonants _(like 'p' or 's')_ look like peaks. Animators use this to help match mouth shapes to words. It's like matching puzzle pieces to make sure everything fits just right.
 
-Acting and dialogue in animation is all about making the characters look and feel real. It's like being a puppet master, but your puppets are drawn or computer-made, and you have to think about how they talk, move, and even think! It's what makes animated characters come alive.
+Acting and dialogue in animation is about making the character feel alive. Animator to think about how they talk, move, because this is what makes animated characters come to life.
 
 
 
