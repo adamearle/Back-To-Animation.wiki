@@ -5,13 +5,14 @@
 * Time & Space.
 * Directional Force.
 * Communication of an idea through time.
+* Dialogue - always get tacked on at the end, but this 9 times out of ten is the lifeblood of animation. We can't forget to though if you can show it rather than speaking can sometimes be better.
 
 
 ## Art of Movement
 Animation is like making a drawing come to life. Imagine you have a flipbook; you draw a little stick figure on each page, and each drawing is slightly different. When you flip through the pages quickly, the stick figure appears to move. That's the art of movement!
 
 Frame/Cel
-Frames, or cels, are like individual pages in your flipbook. Each frame holds a single picture, and when you play all those pictures in a sequence, you get animation. Think of each frame as a snapshot of a moment in time.
+Frames, or cells, are like individual pages in your flipbook. Each frame holds a single picture, and when you play all those pictures in a sequence, you get animation. Think of each frame as a snapshot of a moment in time.
 
 ## Key Setting
 A key setting is like telling the stick figure in your flipbook where to stand at specific times. If you want the stick figure to jump, you'd set one key for the starting position and another for the highest point of the jump. These "key" points guide the movement, and the rest of the frames fill in the action between the keys. It's like connecting the dots!
