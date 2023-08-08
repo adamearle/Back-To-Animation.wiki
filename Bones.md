@@ -49,9 +49,10 @@ A rig's purpose is to assist the animator to create the impression of movement
 *
 
 
-## Why does a bone need to?
-* Straight
-* Bendy 
-* Replaceable
-* Flexible
+## What does a bone need to do?
 * Attachable
+* Flexible
+> * Straight
+> * Curve (Bend) 
+* Replaceable
+
