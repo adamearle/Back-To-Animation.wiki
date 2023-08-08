@@ -5,16 +5,16 @@ Searching for solutions.
 * Easily bring in references and animatics.
 * Working with only one timeline.
 * Visualise waveforms.
-* Stop using cursor sculpt grab tools.
-* Getting rid of rigging Ui pickers.
+* Stop using the cursor and start using the sculpt grab tools.
+* Get rid of rigging Ui pickers _(oh my gaaad, that so 1999)_
 * Keep animators in the viewport and the timeline.
-* Onion Skinning.
-* Updated Motion Paths.
-* Selection is decision making and when it comes to animation we want to filter this down and keep it simple. how to simplify _(This is a big topic)_ ?
+* Onion Skinning and Pinning keyframes for reference
+* Motion Path could actually be the cure for FK and IK. At the moment animation in 3D is like driving a road under a car. Motion paths would be like driving a car along the road.
+* Selection is decision-making. When it comes to animation we want to filter this down and keep it simple. How to simplify _(This is a big topic)_ ?
 * Rotating from different positions.
-* Lock it down. Is snaping a solution?
-* Limited keyframing - Hidden baked keys.
-* Compatability - How to send animation data to other software? Do we really need to? What about Games? .abc is that a solution.
+* Lock it down. Is snaping a solution? Can we animate with the 3D cursor?
+* Limited keyframing. Do we really need to keep auto/baking keys and simplifying keys? All of this could be built in and maybe ties in with motion paths.
+* Compatability - How to send animation data to other software? Do we really need to? What about Games? .abc & mesh caching is that a solution?
 * NO IK & NO FK - What we really want is straights and curves. Motion? Snaping? 3D Cursor? Locking/ Pinning.
 
 ## Facemaps potential way of animating.
