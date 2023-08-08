@@ -12,7 +12,7 @@ Cost, Time, and Resources, we need to take into consideration that not everyone,
 Usually, a project is heavily affected by one of the three costs, Time or Resources.
 
 ## What's the Scenario for Animation and have we lost our way?
-In other words what your flavor artists, animators, directors, producers, managers and the rest are faced with here?
+In other words, what's your flavor of animation? This is going to affect decision-making for artists, animators, directors, producers, managers and the rest that are faced with their chosen genre of animation. Each of the genres is going to have a dedicated workflow and pipeline that need to be considered at a minimum. This list below can easily branch out into other more specified styles.
 
 1. 3D 
 1. 2D Traditional
