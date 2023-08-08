@@ -33,4 +33,6 @@ So what is the way forward that keeps the system easy to use and fluid? I believ
 * Pose to pose animation
 * Straight-ahead animation
 * A mix of both **Pose to Pose** and **Straight-Ahead** animation
+* Self Direction. Taking notes for the animation your working on.
+* Review not preview. Sanity checks peer reviews and significant others for taking notes written drawn and recorded.
 
