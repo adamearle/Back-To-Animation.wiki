@@ -8,9 +8,21 @@ Bones are connected with meshes through deformations parenting and Constraints
 
 
 ## How to simplify bones? Do we need them?
-*
-*
-*
+* Blender Bones are interesting because they are made up of 2 points in space. T head and tail
+* Perhaps animating the bones switching direction the bone count is changing
+* Rigs could be made from curves that deform the mesh bone can drive the deformation of the curve with bones being constantly switched out.
+* If curves can drive the mesh, then do we really need bones at all? 
+> Keyable Curve points
+> IK FK how does that work? Auto Ik Made available of all parented objects? 
+> 1. One curve object or multiple curve objects for rigging?
+> 1. When animating points vertice could become bigger to act more like handles this could be a checkbox. When points are keyframed they change in size
+> 1. Color code curves similar to bones and meshed for better readability, this should also roll over into hair for grooming hair 
+* Facemaps could be used as
+> 1. Bones. Bones kept as they are, or bones as editable meshes, this would offer a fast more accurate weight painting experience.
+> 1. Handles for the animator to manipulate. 
+> 1. Facemap view for animators. This would act as a way to show the animator's controls on the mesh for manipulation. Overlay check box
+> 1. Facemap Collections/ Layer/ groups would as act as a way of having different facemap setups. Essentially being a different rigging setup. This would act as a single extra keying layer for switching out the facemap rigs.
+* Changing pie
 
 ## What does a bone need to do? 
 * Be keyframe
