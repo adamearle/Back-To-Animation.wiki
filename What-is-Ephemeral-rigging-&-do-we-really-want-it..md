@@ -4,6 +4,6 @@ https://www.justtodosomethingbad.com/blog/2017/10/9/what-makes-a-rig-ephemeral#:
 
 important to note that this is inspired by Source Film Maker. https://www.youtube.com/@SourceFilmMaker/videos
 
-So what is it that this guy really wants to do?
+So what does this guy really want to do? Be a rigger or animate and craft stories? My my money is on animate & craft stories, rigging is the hurdle.
 
 Beautiful Animation https://vimeo.com/570818616
