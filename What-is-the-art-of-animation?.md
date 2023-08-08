@@ -1,7 +1,7 @@
 ## Description of the animation
 * Art of movement.
 * Frame/ Cel a container that holds image information.
-* Key setting a position in space for an image to move its take 2 key to give the impression of movement.
+* Key. Setting a position in space. For an image to look like is moving there will need to be a minimum of 2 keys to help give the impression of movement.
 * Time & Space.
 * Directional Force.
 * Communication of an idea through time.
