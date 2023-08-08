@@ -12,7 +12,7 @@ Cost, Time, and Resources, we need to take into consideration that not everyone,
 Usually, a project is heavily affected by one of the three costs, Time or Resources.
 
 ## What's the Scenario for Animation and have we lost our way?
-In other words, what's your flavor of animation? This is going to affect decision-making for artists, animators, directors, producers, managers and the rest that are faced with their chosen genre of animation. Each of the genres is going to have a dedicated workflow and pipeline that need to be considered at a minimum. This list below can easily branch out into other more specified styles.
+In other words, what's your flavor of animation? This is going to affect decision-making for artists, animators, directors, producers, managers and the rest that are faced with their chosen genre of animation. Each of the genres is going to have a dedicated workflow and pipeline that need to be considered at a minimum. This list below can easily branch out into other more specified styles. Such as 3D NPR in live-action backgrounds with 2D FX. So to be captain obvious we want every flavor of ice cream, not just one. All of these basic animation styles need to work together.
 
 1. 3D 
 1. 2D Traditional
@@ -20,6 +20,7 @@ In other words, what's your flavor of animation? This is going to affect decisio
 1. Stop Motion
 1. Hybrid
 1. Ai Filtering
+1. Compositing
 
  
 
