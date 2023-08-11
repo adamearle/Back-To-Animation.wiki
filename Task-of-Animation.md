@@ -24,15 +24,15 @@ In other words, what's your flavor of animation? This is going to affect decisio
 
  
 ## Levels Of Animation Difficulty
-No interaction
-Interaction with prop
-Character to Character interaction 
-Character to Character interaction with prop
-2D & 3D integration
-Interaction with prop
-Character to Character interaction 
-Character to Character interaction with prop
-Live Action Character to Character interaction with prop
+1. No interaction
+1. Interaction with prop
+1. Character to Character interaction 
+1. Character to Character interaction with prop
+1. 2D & 3D integration
+1. Interaction with prop
+1. Character to Character interaction 
+1. Character to Character interaction with prop
+1. Live Action Character to Character interaction with prop
 
 
 
