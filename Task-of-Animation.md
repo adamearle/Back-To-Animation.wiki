@@ -35,5 +35,35 @@ In other words, what's your flavor of animation? This is going to affect decisio
 1. Live Action Character to Character interaction with prop
 
 
+## 28 Principles of Animation
+[https://www.youtube.com/watch?v=yiGY0qiy8fY](https://www.youtube.com/watch?v=yiGY0qiy8fY)
 
+1. Pose and Mood
+1. Shape and Form
+1. Anatomy
+1. Model or Character
+1. Weight
+1. Line and Silhouette
+1. Action and Reaction
+1. Perspective
+1. Direction
+1. Tension
+1. Planes
+1. Solidity
+1. Arcs
+1. Squash and Stretch
+1. Beat and Rythm
+1. Depth and Volume
+1. Overlap and follow through
+1. Timing
+1. Working from extreme to extreme
+1. Straights and Curves
+1. Primary and secondary action
+1. Staging and composition
+1. Anticipation
+1. Caricature
+1. Details
+1. Texture
+1. Simplification
+1. Positive and negative shapes 
 
