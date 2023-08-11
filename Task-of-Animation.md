@@ -23,6 +23,16 @@ In other words, what's your flavor of animation? This is going to affect decisio
 1. Compositing
 
  
+## Levels Of Animation Difficulty
+No interaction
+Interaction with prop
+Character to Character interaction 
+Character to Character interaction with prop
+2D & 3D integration
+Interaction with prop
+Character to Character interaction 
+Character to Character interaction with prop
+Live Action Character to Character interaction with prop
 
 
 
