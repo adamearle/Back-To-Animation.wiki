@@ -51,3 +51,6 @@ Aligorith’s Lair posts explored
 1. [https://aligorith.blogspot.com/2011/02/extending-25-coding-your-own-builtin.html](https://aligorith.blogspot.com/2011/02/extending-25-coding-your-own-builtin.html)
 1. [https://aligorith.blogspot.com/2015/03/animation-system-roadmap.html](https://aligorith.blogspot.com/2015/03/animation-system-roadmap.html)
 1. https://aligorith.blogspot.com/2013/09/depsgraph-animato-integration.html#more
+
+Vertex Animation
+1. https://vimeo.com/52235891
