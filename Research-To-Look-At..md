@@ -52,6 +52,6 @@ Aligorith’s Lair posts explored
 1. [https://aligorith.blogspot.com/2015/03/animation-system-roadmap.html](https://aligorith.blogspot.com/2015/03/animation-system-roadmap.html)
 1. https://aligorith.blogspot.com/2013/09/depsgraph-animato-integration.html#more
 
-Vertex Animation
+## Vertex Animation
 1. https://vimeo.com/52235891
 1. https://mush3d.com/
