@@ -109,7 +109,12 @@ The fusion of weight painting, curves, and Facemaps provides a robust and flexib
 
 
 
-## Selection:
+## Animation Selection:
 Rig Pre-selection feedback on hover
 * Bounding box
 * Color
+
+Keyframe Selection
+* Key colours
+
+
