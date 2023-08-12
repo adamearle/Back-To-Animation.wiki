@@ -106,3 +106,10 @@ For more advanced applications, Keyframe the vertices, and curves driving blend 
 
 
 The fusion of weight painting, curves, and Facemaps provides a robust and flexible system to control mesh deformations. It would let artists manipulate weights in a more visual and intuitive way, reducing the complexity of weight painting and making the process more artist-friendly. The aim would be to have a toolset that enhances the artistic control over character animations in Blender.
+
+
+
+## Selection:
+Rig Pre-selection feedback on hover
+* Bounding box
+* Color
