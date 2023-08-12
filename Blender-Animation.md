@@ -17,8 +17,10 @@ With so many areas of interest and crossover, it would have to be said despite w
 * Games
 
 ## Slap Rigs
+A temp rig acting as a tool to affect an initial base rig? Nice idea, but what's beyond this? It is really necessary.
+
 ### Bones are the problem 
-* weight painting, so why do we need them?
+* Weight painting, do we need it?
 * Bones can't be swapped out frame by frame? A great example that can do this is OpenToonz. However bringing this ability over to 3D, 2D, and everything else in Blender and keeping it fluid using bones is hard to see.
 * Ephermerial rigging is a nice term and alluring for technical artists.
 
