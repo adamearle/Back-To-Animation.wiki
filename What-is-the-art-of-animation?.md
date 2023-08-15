@@ -65,7 +65,7 @@ Characters should move a little, even if they're standing still. It's like how y
 ### Reading the Peaks & Valleys of the Waveform
 When looking at the sound of the dialogue, vowels (like 'a' or 'o') look like valleys, and consonants _(like 'p' or 's')_ look like peaks. Animators use this to help match mouth shapes to words. It's like matching puzzle pieces to make sure everything fits just right.
 
-Acting and dialogue in animation is about making the character feel alive. This is probably the most important principle to keep coming back to  does this character "feel" alive.
+Acting and dialogue in animation is about making the character feel alive. This is probably the most important principle to keep coming back to. So keep asking the question what does this character need to "feel" alive?
 
 
 
