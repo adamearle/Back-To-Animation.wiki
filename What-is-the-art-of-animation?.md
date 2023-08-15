@@ -47,7 +47,7 @@ When characters talk, their mouths need to match the words. If a character says 
 ### End of Sentence = Blink and Maybe New Pose
 When people finish talking, they often blink or move a bit. In animation, doing this helps the character look more real. Think of it like taking a breath after finishing a sentence in a storybook.
 
-### 98% Don't Offset the Face
+### 98% Don't Offset the face
 Most of the time, animators keep the face moving together. If the eyes and mouth move separately, it might look strange. Imagine if your eyes looked left, but your mouth moved right; it would be confusing!
 
 ### Listen for the Accent or Stressed Words
@@ -57,17 +57,15 @@ When people talk, some words are louder or have more energy. Animators use this 
 The way a character's voice sounds can help decide how their head moves. If they sound happy and excited, their head might lift. If they sound sad or tired, their head might drop. It's like nodding yes when you agree with something.
 
 ### Breakdown Key the Journey to the Adjective
-This means showing the little movements that get a character to a big movement. If a character is going to jump, you'd show them bend down first. It's the details that make it look real!
+This means showing the little movements that get a character to a big movement. If a character is going to jump, you'd show them to bend down first. It's the details that make it look real!
 
 ### Don't Have Your Character Look Like They're Stuck in One Spot
 Characters should move a little, even if they're standing still. It's like how you might shuffle your feet if you're waiting in line; it makes things look more natural.
 
 ### Reading the Peaks & Valleys of the Waveform
-When looking at the sound of the dialogue, vowels (like 'a' or 'o') look like valleys and consonants _(like 'p' or 's')_ look like peaks. Animators use this to help match mouth shapes to words. It's like matching puzzle pieces to make sure everything fits just right.
+When looking at the sound of the dialogue, vowels (like 'a' or 'o') look like valleys, and consonants _(like 'p' or 's')_ look like peaks. Animators use this to help match mouth shapes to words. It's like matching puzzle pieces to make sure everything fits just right.
 
-Acting and dialogue in animation is about making the character feel alive. Animator to think about how they talk, move, because this is what makes animated characters come to life.
-
-
+Acting and dialogue in animation is about making the character feel alive. This is probably the most important principle to keep coming back to  does this character "feel" alive.
 
 
 
