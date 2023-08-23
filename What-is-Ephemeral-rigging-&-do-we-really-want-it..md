@@ -23,7 +23,7 @@ https://github.com/adamearle/Back-To-Animation/assets/16330340/51eae308-46e4-47b
 
 1. Using bone's location as snap points.
 
-![blender_MLNpmgu1TE](https://github.com/adamearle/Back-To-Animation/assets/16330340/b46b6464-3901-4144-8a1e-0e3c2564f2a8)
+![image](https://github.com/adamearle/Back-To-Animation/assets/16330340/49f4dd1a-2171-4092-807f-22f44cf7ced2)
 
 ## When watching Ephemeral rigging look for 
 1. What is being selected.
