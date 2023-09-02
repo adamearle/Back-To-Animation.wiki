@@ -6,7 +6,7 @@ https://www.youtube.com/watch?v=PMCrk7H_knI&ab_channel=3DAnimationInternships
 
 
 ## How to do this in Blender
-Great started example here of how it might look like
+Great starter example here. Of the Blender community trying to hack its way around this once again.
 https://www.youtube.com/watch?v=VWzd1o3ydjM&ab_channel=LordCmac
 
 ## Recreating Deformer in Blender - Things to consider
@@ -17,13 +17,17 @@ https://www.youtube.com/watch?v=VWzd1o3ydjM&ab_channel=LordCmac
 ## Life Beyond Curve Net
 * Blender already has a built-in sculpting system.
 * The AnimAll addon proves that vertices can be animated in space.
-* At the moment there is no way of storing the surface (the vertex matrix data) in their original space.
-* Storing the original vertex data means when the artist sculpts the mesh there is an offset for how the mesh can be calculated from and to.
+* At the moment there is no way of storing the surface (the vertex matrix data) in their original space).
+* Storing the original vertex data means when the artist sculpts the mesh there is an offset for how the mesh can be calculated for the mesh to be animated correctly.
 
 ### Benefits
 * Implementation looks to be way easier than curve net.
 * No special rigging required.
-* If Blende doesn't have it already there could be a sculpting brush that returns the current animated sculpted mesh to it original position.
-* Keyed sculpted poses could also be stored as Blender shapes automatically.
-* An option to have Sculpted keys or selected sculpted keys be converted into blend shapes.
+* If Blende doesn't have it already there could be a sculpting brush that returns the current animated sculpted mesh to its original position.
+* Keyed sculpted poses could also be stored as Blender shapes keys automatically as an option.
+* An option to have Sculpted keys or "Selected" sculpted keys be converted into blend shapes.
+* Less technical overhead more creative control.
+
+## Letting go
+It's always important not to be so tied down to current trends and ideas that we can't progress. Remember this is for artists creating animation. The more technical overhead that can be removed for artists means more incredible artwork can be created.  Keep the workflow fluid, keep it open.  
 
