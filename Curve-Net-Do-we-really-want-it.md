@@ -1,6 +1,8 @@
 # Curve Net
 https://www.youtube.com/watch?v=PMCrk7H_knI&ab_channel=3DAnimationInternships
-![image](https://github.com/adamearle/Back-To-Animation/assets/16330340/761261a2-08ad-40d6-82f6-f5ad8e76fe21)
+
+![image](https://github.com/adamearle/Back-To-Animation/assets/16330340/165c8c77-ec68-4990-8ab8-d8165ffda93d)
+
 
 ## How to do this in Blender
 https://www.youtube.com/watch?v=VWzd1o3ydjM&ab_channel=LordCmac
