@@ -115,13 +115,31 @@ Rig Pre-selection feedback on hover
 * Color
 
 Keyframe Selection
-* Key colours
+* Significant color change on key selections
 
 
-## Full Body IK
+## Full Body IK with Curves
 *
 *
 *
 *
 *
 
+## Ragdoll with Curves
+*
+*
+*
+*
+*
+
+## Physics with Curves
+*
+*
+*
+*
+
+## Muscle with Curves
+*
+*
+*
+*
