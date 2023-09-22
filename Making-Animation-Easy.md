@@ -143,3 +143,7 @@ Keyframe Selection
 *
 *
 *
+## Image-Based Motion Capture
+* Setup Tuts already done in blender
+> * https://www.youtube.com/watch?v=O7nNO3FLkLU&ab_channel=GadgetWorkbench
+> * https://www.youtube.com/watch?v=GRcxqPUBr6Q&ab_channel=GSFXMentor
