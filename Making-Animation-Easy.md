@@ -61,16 +61,15 @@ Curve Modifier is a powerful tool that deforms a mesh along a curve. This modifi
 How Facemaps and curves could work together:
 
 1. Curve-Based Bone Manipulation:
-The most straightforward application is to use curves to drive the deformation of bones, which in turn deform the mesh. This is especially useful for creating complex, smooth movements. For example, instead of having a series of bones for a spine with individual rotation controls, you could create a curve that represents the path of the spine. The bones follow this curve, allowing for more organic and easily controllable spine movements.
+The most straightforward application is to use curves to drive the deformation. This is especially useful for creating complex, smooth movements. For example, instead of having a series of bones for a spine with individual rotation controls, a single curve for the spine. If there is a need bones could follow the curve. Bones could be parented or hooked to the control curve. Keyframing vertex data allows for the animation process to be even more simplified and lightweight.
 
-1. Localized Deformation with Facemaps:
-You could also use Facemaps in combination with curve modifiers for localized deformations. For instance, imagine you have a Vertex Group for a character's belly region. You could apply a curve modifier that only affects Vertex Groups, allowing for easy and direct control of belly deformation, which is great for breathing animations or portraying weight.
+[https://www.youtube.com/watch?v=EBvRKpuPjIo](https://www.youtube.com/watch?v=EBvRKpuPjIo)
 
 1. Flexible Facial Rigging:
-For facial animation, you could use Facemaps to define regions of the face, and curves to drive the movement of those regions. For example, a curve could be used to animate a smile or frown, with the Facemaps ensuring that only the mouth region of the mesh is affected.
+For facial animation, Vertex groups can define regions of the face, and curves to drive the movement of those regions. For example, a curve could be used to animate a smile or frown, with the Vertex Groups ensuring that only the mouth region of the mesh is affected.
 
 1. Advanced Expression Control:
-The Curve modifier can also be used to create more advanced facial expressions by allowing bones in the facial rig to follow custom paths. This can create more nuanced and unique expressions. Facemaps can help to isolate the influence of these deformations to specific parts of the face.
+The Curve modifier can also be used to create more advanced facial expressions by allowing bones in the facial rig to follow custom paths. This can create more nuanced and unique expressions. Vertex Groups can help to isolate the influence of these deformations to specific parts of the face.
 
 1. Procedural Animation and Rigging:
 Curves can also be used procedurally to generate animation or rigging effects. For example, you could create a setup where a wave-like motion is sent down a curve, which drives the movement of bones aligned to that curve, resulting in an automatic, wavy motion of a character's appendage.
