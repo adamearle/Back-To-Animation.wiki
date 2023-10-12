@@ -8,7 +8,7 @@ Bones are connected with meshes through deformations parenting and Constraints
 
 
 ## How to simplify bones? Do we need them?
-* Blender Bones are interesting because they are made up of 2 points in space. T head and tail
+* Blender Bones are interesting because they're made up of 2 points in space, the head & tail.
 * Perhaps animating the bones switching direction the bone count is changing
 * Rigs could be made from curves that deform the mesh bone can drive the deformation of the curve with bones being constantly switched out.
 * If curves can drive the mesh, then do we really need bones at all? 
@@ -35,7 +35,7 @@ Bones are connected with meshes through deformations parenting and Constraints
 *
 
 ## What does a rig need to do?
-A rig's purpose is to assist the animator to create the impression of movement
+A rig's purpose is to assist the animator in creating the impression of movement
 * Assist
 * Impression
 * Movement
@@ -56,4 +56,6 @@ Would be good if all of this was at a frame-by-frame level.
 > * Straight
 > * Curve (Bend) 
 * Replaceable
+* Physics
+> * Spring Bones https://github.com/artellblender/springbones/blob/master/spring_bones.py
 
