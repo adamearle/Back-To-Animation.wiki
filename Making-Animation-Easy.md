@@ -66,7 +66,8 @@ The most straightforward application is to use curves to drive the deformation. 
 [https://www.youtube.com/watch?v=EBvRKpuPjIo](https://www.youtube.com/watch?v=EBvRKpuPjIo)
 
 1. Flexible Facial Rigging:
-For facial animation, Vertex groups can define regions of the face, and curves to drive the movement of those regions. For example, a curve could be used to animate a smile or frown, with the Vertex Groups ensuring that only the mouth region of the mesh is affected.
+For the facial animation, Vertex groups can define regions of the face, and curves to drive the movement of those regions ie. a smile or frown.
+Alternatively, Artist Animate sculpted the mesh while mesh shrinkwrapped to a based model that could also be deformed from the inside out using other objects that could be sculpted and keyed. Updates we need to make available to **Shrinkwrap modifier**, **Curve modifier** & possibly the sculpt mode for this to be taken advantage of.
 
 1. Advanced Expression Control:
 The Curve modifier can also be used to create more advanced facial expressions by allowing bones in the facial rig to follow custom paths. This can create more nuanced and unique expressions. Vertex Groups can help to isolate the influence of these deformations to specific parts of the face.
@@ -88,8 +89,8 @@ The combination of Curve Modifiers, bones, and Facemaps could provide a more org
 ## Blender's Weight painting
 The idea of integrating weight painting, curves, and Facemaps together offers a new level of control over deformation and mesh manipulation. Let's explore how this could work:
 
-1. Localized Weight Painting with Facemaps:
-Facemaps can serve as a guide to confine the area for weight painting. For instance, if you have a Vertex Groups of a character's arm, you could restrict weight painting to this specific region, ensuring you don't unintentionally influence other parts of the mesh. This is extremely helpful in managing complex characters with many overlapping parts.
+1. Localized Weight Painting with Vertex Groups:
+Vertex Groups can serve as a guide to confine the area for weight painting. For instance, if you have a Vertex Groups of a character's arm, you could restrict weight painting to this specific region, ensuring you don't unintentionally influence other parts of the mesh. This is extremely helpful in managing complex characters with many overlapping parts.
 
 2. Curve-Controlled Weight Distribution:
 You could use a curve to control the weight distribution across a particular Vertex group. By adjusting the curve, you're effectively controlling how weights are distributed across that specific region of the mesh. This can allow for very fine control over deformations and how they taper off across a region.
@@ -98,7 +99,7 @@ You could use a curve to control the weight distribution across a particular Ver
 Curves could also be used to dynamically adjust weights. Example: a character's arm is bending, a curve could be used to adjust the weights of the vertices along the bend to create a more natural deformation.
 
 4. Interactive Weight Painting UI:
-In a potential tool UI, you could have an interactive representation of the Facemaps where you could draw a curve directly on it to control the weight distribution. This can provide a more intuitive and visual approach to weight painting.
+In a potential tool UI, you could have an interactive representation of the Vertex Group where you could draw a curve directly on it to control the weight distribution. This can provide a more intuitive and visual approach to weight painting.
 
 5. Curve-Driven Morphing:
 For more advanced applications, Keyframe the vertices, and curves driving blend shape or morphing effect, with weights controlling the strength of the Shape key for different parts of the Vertex Groups. Useful for creating localized effects like a bulging muscle during a strong movement.
@@ -117,27 +118,29 @@ Keyframe Selection
 * Significant color change on key selections
 
 
-## Full Body IK with Curves
+## Full Body IK with & without Curves + Geo
 *
 *
 *
 *
 *
 
-## Ragdoll with Curves
-*
-*
-*
-*
-*
-
-## Physics with Curves
+## Ragdoll with & without Curves + Geo
+* 
 *
 *
 *
 *
 
-## Muscle with Curves
+## Physics with & without Curves + Geo
+* Demo of [https://github.com/artellblender/springbones/blob/master/spring_bones.py](https://github.com/artellblender/springbones/blob/master/spring_bones.py)
+
+
+*
+*
+*
+
+## Muscle with & without Curves + Geo
 *
 *
 *
